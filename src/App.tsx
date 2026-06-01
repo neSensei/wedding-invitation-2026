@@ -6,6 +6,7 @@ import { Couple } from './components/Couple';
 import { Timeline } from './components/Timeline';
 import { DressCode } from './components/DressCode';
 import { RsvpForm } from './components/RsvpForm';
+import { WeddingPatterns } from './components/WeddingPatterns';
 
 export default function App() {
   const [isAuthorized, setIsAuthorized] = useState(false);
@@ -49,8 +50,11 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-cream text-stone-900 font-sans selection:bg-sand-200">
-      <main>
+    <div className="min-h-screen bg-cream text-stone-900 font-sans selection:bg-sand-200 relative">
+      {/* Добавляем узоры на фон */}
+      <WeddingPatterns />
+      
+      <main className="relative z-10">
         <Intro />
         <Welcome />
         <Couple />
@@ -61,4 +65,3 @@ export default function App() {
     </div>
   );
 }
-
